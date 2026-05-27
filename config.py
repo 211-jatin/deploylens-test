@@ -1,0 +1,2 @@
+TIMEOUT = 30
+MAX_RETRY = 3
